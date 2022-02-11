@@ -43,12 +43,12 @@ The objective of my game is for the user reconnect Little Red with his family by
 
 # Game Synopsis
 
-## Story Setting
-
 “Where’s the Ground?” is a puzzle-platformer where your character is known as Little Red. Little Red is a teenager in the Square Family who has clumsily fell all the way down from the safety of his home into the Spike Factory. The Spike Factory is a mysterious and dangerous place that was cursed by the Circle Family which made everything down there invisible. Little Red has heard a rumor that there are secret platforms in the Spike Factory. He is determined to find these secret platforms and make it back to his family safe and sound.
 
-## Player's Role
+## Story Setting
 
 The game setting starts with showing what happened to Little Red as he falls from the safety of his family to the Spike Factory. Once in the Spike Factory, the player must help Little Red travel through 5 levels of the Spike Factory until he reaches his family.
+
+## Player's Role
 
 The player will be controlling Little Red to make sure that he makes it home safely by avoiding the invisible spikes.
