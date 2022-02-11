@@ -1,10 +1,8 @@
 # Where's the Ground?
 <br>
 <br>
-<br>
-<br>
-<br>
  By: Steve Salah
+<br>
  February 10, 2022, Version 1
 
 # Table of Contents
