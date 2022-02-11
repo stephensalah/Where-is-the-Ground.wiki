@@ -7,9 +7,9 @@
 
 1. [Game Overview](#Game-Overview)
 <br>
-   1. [High Concept](##High-Concept)
+[High Concept](##High-Concept)
 <br>
-   2. [X-Statement](###X-Statement)
+[X-Statement](###X-Statement)
 <br>
 2. [Game Features](#Game-Features)
 <br>
