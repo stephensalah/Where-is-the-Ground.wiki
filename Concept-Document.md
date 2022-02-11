@@ -1,6 +1,4 @@
 # Where's the Ground?
-<br>
-<br>
  By: Steve Salah
 <br>
  February 10, 2022, Version 1
