@@ -8,11 +8,11 @@
 
 # Game Overview
 
-*TITLE: Where’s the Ground?
-*PLATFORM: PC Standalone
-*GENRE: Puzzle/Platformer
-*RATING: (E) ESRB
-*TARGET: Casual Gamers (aging from 8-15)
+* TITLE: Where’s the Ground?
+* PLATFORM: PC Standalone
+* GENRE: Puzzle/Platformer
+* RATING: (E) ESRB
+* TARGET: Casual Gamers (aging from 8-15)
 
 
 ## High Concept
@@ -24,6 +24,10 @@
 You better double-check the ground before jumping into this new mind-bending platformer game. The only question you should ask yourself is…Where’s the Ground?
 
 # Game Features
+* New concept for a classic genre of gaming.
+* Fun puzzle-solving with smooth progression.
+* Multiple levels that increase in difficulty
+
 
 # Game Objectives
 
