@@ -6,8 +6,11 @@
 # Table of Contents
 
 [Game Overview](#Game-Overview)
+<br>
 [Game Features](#Game-Features)
+<br>
 [Game Objectives](Game-Objectives)
+<br>
 [Game Synopsis](Game-Synopsis)
 
 # Game Overview
