@@ -5,12 +5,12 @@
 
 # Table of Contents
 
-[Game Overview](#1: -Game Overview)
+[Game Overview](#Game-Overview)
 [Game Features][2]
 [Game Objectives][3]
 [Game Synopsis][4]
 
-# [1]: Game Overview
+# Game Overview
 
 * TITLE: Where’s the Ground?
 * PLATFORM: PC Standalone
