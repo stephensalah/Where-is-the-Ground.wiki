@@ -5,7 +5,7 @@
 
 # Table of Contents
 
-1. [Game Overview](#Game-Overview)
+[Game Overview](#Game-Overview)
 <br>
 [High Concept](##High-Concept)
 <br>
