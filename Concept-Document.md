@@ -7,15 +7,15 @@
 
 1. [Game Overview](#Game-Overview)
 <br>
-   1. [High Concept](##High-Concept)
+[High Concept](##High-Concept)
 <br>
 [X-Statement](###X-Statement)
 <br>
-[Game Features](#Game-Features)
+2. [Game Features](#Game-Features)
 <br>
-[Game Objectives](#Game-Objectives)
+3. [Game Objectives](#Game-Objectives)
 <br>
-[Game Synopsis](#Game-Synopsis)
+4. [Game Synopsis](#Game-Synopsis)
 
 # Game Overview
 
