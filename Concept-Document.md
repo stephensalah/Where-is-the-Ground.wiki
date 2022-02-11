@@ -6,9 +6,9 @@
 # Table of Contents
 
 [Game Overview](#Game-Overview)
-[Game Features][2]
-[Game Objectives][3]
-[Game Synopsis][4]
+[Game Features](#Game-Features)
+[Game Objectives](Game-Objectives)
+[Game Synopsis](Game-Synopsis)
 
 # Game Overview
 
@@ -27,17 +27,17 @@
 
 You better double-check the ground before jumping into this new mind-bending platformer game. The only question you should ask yourself is…Where’s the Ground?
 
-# [2]: Game Features
+# Game Features
 * New concept for a classic genre of gaming.
 * Fun puzzle-solving with smooth progression.
 * Multiple levels that increase in difficulty
 
 
-# [3]: Game Objectives
+# Game Objectives
 
 The objective of my game is for the user reconnect Little Red with his family by traversing through the 5 levels of the Spike Factory without hitting the spikes along the way. 
 
-# [4]: Game Synopsis
+# Game Synopsis
 
 “Where’s the Ground?” is a puzzle-platformer where your character is known as Little Red. Little Red is a teenager in the Square Family who has clumsily fell all the way down from the safety of his home into the Spike Factory. The Spike Factory is a mysterious and dangerous place that was cursed by the Circle Family which made everything down there invisible. Little Red has heard a rumor that there are secret platforms in the Spike Factory. He is determined to find these secret platforms and make it back to his family safe and sound.
 
