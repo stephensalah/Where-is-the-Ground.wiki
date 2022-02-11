@@ -5,17 +5,12 @@
 
 # Table of Contents
 
-[Game Overview](#Game-Overview)
-<br>
-[High Concept](##High-Concept)
-<br>
-[X-Statement](###X-Statement)
-<br>
-[Game Features](#Game-Features)
-<br>
-[Game Objectives](#Game-Objectives)
-<br>
-[Game Synopsis](#Game-Synopsis)
+1. [Game Overview](#Game-Overview)
+   1. [High Concept](##High-Concept)
+   2. [X-Statement](###X-Statement)
+2. [Game Features](#Game-Features)
+3. [Game Objectives](#Game-Objectives)
+4. [Game Synopsis](#Game-Synopsis)
 
 # Game Overview
 
