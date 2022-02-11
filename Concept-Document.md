@@ -5,7 +5,7 @@
 
 # Table of Contents
 
-[Game Overview](-Game Overview)
+[Game Overview](#1: -Game Overview)
 [Game Features][2]
 [Game Objectives][3]
 [Game Synopsis][4]
