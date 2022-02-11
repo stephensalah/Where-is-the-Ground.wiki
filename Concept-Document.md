@@ -39,7 +39,7 @@ You better double-check the ground before jumping into this new mind-bending pla
 
 # Game Objectives
 
-The objective of my game is for the user reconnect Little Red with his family by traversing through the 5 levels of the Spike Factory without hitting the spikes along the way. 
+The objective of my game is for the user to reconnect Little Red with his family by traversing through the 5 levels of the Spike Factory without hitting the spikes along the way. 
 
 # Game Synopsis
 
