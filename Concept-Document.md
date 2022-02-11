@@ -9,9 +9,9 @@
 <br>
 [Game Features](#Game-Features)
 <br>
-[Game Objectives](Game-Objectives)
+[Game Objectives](#Game-Objectives)
 <br>
-[Game Synopsis](Game-Synopsis)
+[Game Synopsis](#Game-Synopsis)
 
 # Game Overview
 
