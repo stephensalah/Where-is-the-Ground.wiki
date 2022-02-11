@@ -6,8 +6,8 @@
 # Table of Contents
 
 1. [Game Overview](#Game-Overview)
-   1. [High Concept](##High-Concept)
-   2. [X-Statement](###X-Statement)
+   1. [High Concept](#High-Concept)
+   2. [X-Statement](#X-Statement)
 2. [Game Features](#Game-Features)
 3. [Game Objectives](#Game-Objectives)
 4. [Game Synopsis](#Game-Synopsis)
