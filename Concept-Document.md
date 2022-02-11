@@ -1,4 +1,4 @@
-#Where's the Ground?
+# Where's the Ground?
 
 
 
@@ -6,8 +6,8 @@
 
 
 
-###By: Steve Salah
-###February 10, 2022, Version 1
+### By: Steve Salah
+### February 10, 2022, Version 1
 
 # Table of Contents
 
